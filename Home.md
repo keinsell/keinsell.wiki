@@ -1,1 +1,1 @@
-Welcome to the keinsell wiki!
+Pewnego dnia postanowiłem stworzyć stronę internetową ale ze względu na powtarzalność konceptów przemijających w moim życiu pomyślałem że repozytorium w postaci Wikipedii które umożliwia referencje będzie bardziej na miejscu (choć w moim światopoglądzie wydaje się to skrajnie bezsensownym pomysłem).
