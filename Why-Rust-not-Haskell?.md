@@ -1,0 +1,3 @@
+I've been going through this battle multiple times in my life, eventually I do like both languages and been adapting myself to Haskell more and more, maybe someday I will actually build a thing with it.
+
+Distribution? yeah...
