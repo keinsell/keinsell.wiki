@@ -1,1 +1,1 @@
-**Any application or service accessible from web is a production application.**
+**Any application or service that is accessible from the web is, by definition, a production application — regardless of how it was built, how confident you are in its stability, or what you intended to call it.**
