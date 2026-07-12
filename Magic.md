@@ -1,1 +1,1 @@
-If you would ever into asking me whatever I do believe in magic or not, answer is oblivious.
+If you were ever to ask me whether I believe in magic or not, the answer is obvious.
