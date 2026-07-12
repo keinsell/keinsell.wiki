@@ -1,1 +1,3 @@
 > “Any technology distinguishable from magic is insufficiently advanced”
+
+[There is a correlation between creativity and diagnosable mental health issues](https://en.wikipedia.org/wiki/Creativity_and_mental_health), and despite the suffering that can accompany creativity, it can potentially be regarded as a gift that others do not possess.
