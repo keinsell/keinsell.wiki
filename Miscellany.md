@@ -1,4 +1,4 @@
-> “Any technology distinguishable from magic is insufficiently advanced”
+> “Any sufficiently advanced technology is indistinguishable from magic.”
 
 > "No great mind has ever existed without a touch of madness."
 
