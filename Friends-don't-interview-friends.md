@@ -1,0 +1,1 @@
+I would like to say few words about interviews in software industry and why they don't essentially work and will never work as intended.
