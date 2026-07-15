@@ -1,0 +1,1 @@
+I've decided to move out into another username which would be anonymous as with my current one it's too tightly coupled with everything and I've been wondering what could one get from being available in public where not using your real name was somewhat common in spaces where I was.
