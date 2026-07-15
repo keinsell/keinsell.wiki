@@ -1,0 +1,1 @@
+> "There's no drug in the world which could make a replacement for what love is."
