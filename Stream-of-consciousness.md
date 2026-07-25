@@ -1,1 +1,1 @@
-[The little voice in your head](https://pmc.ncbi.nlm.nih.gov/articles/PMC4538954/) isn't always "you" (I guess).
+[The little voice in your head](https://pmc.ncbi.nlm.nih.gov/articles/PMC4538954/) may have multiple personalities.
