@@ -1,0 +1,1 @@
+Never lay a hand on time, even if you could.
