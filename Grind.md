@@ -1,0 +1,1 @@
+> If you must grind, grind on style - everything else you do will change, but style stays with you.
