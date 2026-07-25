@@ -1,0 +1,1 @@
+I have no other option than to belive future will be as good as present is.
