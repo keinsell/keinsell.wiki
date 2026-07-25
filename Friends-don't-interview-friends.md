@@ -1,1 +1,1 @@
-I would like to say few words about interviews in software industry and why they don't essentially work and will never work as intended.
+Hypotetically, If I would like to work with people at some place I would like them to believe in me even if I had moments of underperforming and I would like not to be judged by minor inconvencies. I might struggle but at the end I will eventually become better and stay in good place.
