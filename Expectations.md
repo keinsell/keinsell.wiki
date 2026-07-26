@@ -1,2 +1,0 @@
-I've been expecting too much out of people without expecting much from myself and I don't think this was good idea.
-I'll stay there doing what I am able to in the moment with a grain of hope this may make someone's day better.
