@@ -5,3 +5,5 @@ I've always had a very strong sexual appetite and I don't think that will ever c
 One day, I'd like to be the kind of person who lets someone else practice their shibari skills on me.
 
 If I could say just one thing to my future partner, it would be: take care of your feet and don't worry about small breasts.
+
+Always been open to experimentation and realizing together ideas which we had.
