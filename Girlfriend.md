@@ -1,0 +1,1 @@
+I was inside her and she was inside me, and I'll always look warmly into a moment when we have met - maybe it didn't worked out as you wished to be and maybe we couldn't find a way to each other as much as we wanted. I have nothing else than to hope that you wouldn't let me go when you will find me. I'm grateful for you.
