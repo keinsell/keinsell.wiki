@@ -1,1 +1,3 @@
+> Everything is about love.
+
 > I used to think happiness was about how much love you receive up until now, but maybe in truth, it's about how much you can love with all your heart. I was thinking that being able to pour all your love into someone without a worry in the world, meeting someone who lets you do that, and building a relationship together in mutual reassurance — that might just be what happiness is all about.
