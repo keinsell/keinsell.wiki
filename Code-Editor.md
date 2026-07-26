@@ -1,0 +1,1 @@
+I've gone through all popular code-editors and never flex around them, use your code editor in a way you move through your keyboard and click out a combos for satisfaction, a software in which you do cool combos are your own choice. There are places where I would rather use IDE, Code Editor, Text Editor and Modal Editor - it's all situational, choose what you like.
