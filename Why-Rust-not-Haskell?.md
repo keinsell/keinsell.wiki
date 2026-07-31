@@ -1,3 +1,1 @@
-I've been going through this battle multiple times in my life, eventually I do like both languages and been adapting myself to Haskell more and more, maybe someday I will actually build a thing with it.
-
-Distribution? yeah...
+I've been going through Rust and Haskell debate multiple times in my life, I do like a both language althrough with passage of time I've been learning more and more towards Haskell with type-driven programming and functional programming even through this world have been somewhat new to me when I've been coming from imperative languages like TypeScript or somewhat Rust later on. I'll do a application in Haskell and tame it.
