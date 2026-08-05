@@ -1,0 +1,1 @@
+Don't. Please. Make something. Write tutorials. Whatever. Don't make a CV.
