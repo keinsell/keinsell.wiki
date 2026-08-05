@@ -1,0 +1,1 @@
+You can opt to use generative programming to produce more code in less time. And if you're wondering about the downsides of this approach, they're the same ones already discussed. I'll remain agnostic on this particular topic.
