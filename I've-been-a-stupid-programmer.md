@@ -1,2 +1,5 @@
-I've never been able to solve mathematical problems, most of my programming come from gluing things togher and making sure it would work. 
-I don't undestand what is a technical problem.
+I've been writting code for a bunch of years. I've been in a different roles - design, product management, testing, management - but they didn't stick. And over the years, I've noticed that I'm pretty dumb. Unfortunetly.
+
+I've never been able to solve mathematical problems and even the easiest Leetcode problems were challenging to me. I've been reading about different algorithms and most of the time I couldn't get the formality when I've understood what they were doing (it's obivious sort is sorting). I could follow complex dependencies within my codebase and navigate through architecture, yet never could read code well. I couldn't been able to learn a fancy programming language like Haskell (I couldn't be logical) and I've tried Rust yet it is complex. I hate microservices and modern frontends because they are often used in places where they shouldn't be used, and I had no opportunity to see how and when they are implemented in a scenario where they would be a solution rather than conviction how things should be built.
+
+Most of mine programming capabilities come from gluing things together and making sure it would work.
