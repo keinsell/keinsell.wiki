@@ -1,1 +1,5 @@
-Pewnego dnia postanowiłem stworzyć stronę internetową ale ze względu na powtarzalność konceptów przemijających w moim życiu pomyślałem że repozytorium w postaci Wikipedii które umożliwia referencje będzie bardziej na miejscu (choć w moim światopoglądzie wydaje się to skrajnie bezsensownym pomysłem). Traktowałem to miejsce z lekkim dystansem a moje zapiski w tym miejscu często pojawiały się tutaj przed oficialnym wypuszczeniem na stronę internetową bądź inne miejsce przeznaczone do publikacji - pisałem tutaj od dawna wielokrotnie usuwając i pisząc ponownie to co usunąłem, wyciągnąłem w procesie ważną naukę aby trzymać te informacje z myślą że się one mi przydadzą pewnego dnia.
+> All I know is that I don't know anything.
+
+Wikipedia which I've been maintaining on mine GitHub, was nothing more than a scrapebook with a sentences and references until a well-written pages emerged.
+
+"The Awesomelist of Awesomelists" etc.
