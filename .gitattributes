@@ -1,0 +1,32 @@
+# Markdown files
+*.md linguist-detectable=true
+*.md linguist-language=Markdown
+*.markdown linguist-detectable=true
+*.markdown linguist-language=Markdown
+*.mdx linguist-detectable=true
+*.mdx linguist-language=MDX
+
+# Text files
+*.txt linguist-detectable=true
+
+# Configuration files
+*.json linguist-detectable=true
+*.yaml linguist-detectable=true
+*.yml linguist-detectable=true
+*.toml linguist-detectable=true
+
+# Make documentation visible in language stats
+docs/** linguist-detectable=true
+content/** linguist-detectable=true
+
+# Exclude node_modules and build artifacts from language statistics
+node_modules/** linguist-vendored=true
+dist/** linguist-generated=true
+.astro/** linguist-generated=true
+
+# Line endings
+* text=auto
+*.md text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.astro text eol=lf
