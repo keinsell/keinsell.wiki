@@ -1,0 +1,1 @@
+- `20260820` ["You probably don't need a website"](https://melqtx.com/blog/you-probably-dont-need-a-website/)
