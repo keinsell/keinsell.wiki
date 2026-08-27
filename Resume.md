@@ -1,1 +1,5 @@
-Don't. Please. Make something. Write tutorials. Whatever. Don't make a CV.
+> Don't. Please. Make something. Write tutorials. Whatever. Don't make a CV.
+
+If you are onto a company there should be a instant click with people you're willing to work with and you shouldn't prepare a resume as only way to show up yourself into a world where you wanted to be, I have been doing a lot of stuff through my life and my worst mistake was there was a very little documentation published about it in public. You can write remotely about everything, no matter it's a career-related thing, life, philosophy, science, games or whatever else will come up to your mind.
+
+There's a point in life where your life will eventually be shaped by what you say out to the world, and with this would come opportunities, friends and everything you could possibly imagine - but this requires a little of grit and courage.
