@@ -1,1 +1,3 @@
 You can opt to use generative programming to produce more code in less time. And if you're wondering about the downsides of this approach, they're the same ones already discussed. I'll remain agnostic on this particular topic.
+
+Artificial Intelligence will be somewhat good when given a formally verifiable programming language which would expressively show invariants and protect against incorrect behavior, there would be still a programmer's knowledge needed to be responsible over generative programming which requires either knowledge and/or taste. I don't like when AI does things I like and it's okay for it to help me down do my things.
