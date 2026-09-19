@@ -2,4 +2,6 @@ It's been a December 2024 since I have been feeling a need to show up around to 
 
 At the end of the day, by example out of mine live I have met a lot of words said by people and just only few of them stayed with me and made me remember them therefore they were somewhere closer to me in my world while other have felt somewhere more far - I do mind there will be people who would feel same with mine writing, posts, videos etc. which I've might've published (future me, I believe in you). I've been just sitting too much in a basement being busy worrying rather than push out my thoughts somewhere further and see how it all might play out - I didn't knew what I could potentially give at all.
 
+I think what matters to me the most is to have like a positive impact and be saved in people's inner words just even by a little shard. aka... love.
+
 Matter of fact, rarely I have seen a value in my persona being a public one as my dream always was a family - and everything around this honestly feels like a addition or a wrap where I could potentially been so far for fun or until I will found/find a family in which I would like to be.
