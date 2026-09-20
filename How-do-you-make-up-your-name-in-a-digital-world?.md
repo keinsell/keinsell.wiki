@@ -9,3 +9,5 @@ I think what matters to me the most when it comes to digital space is what we de
 Matter of fact, rarely I have seen a value in my persona being a public one as my dream always was a family - and everything around this honestly feels like a addition or a wrap where I could potentially been so far for fun or until I will found/find a family in which I would like to be.
 
 As some of you know, I still have a problem with deterministically signing off mine words and often when I write I tend to throw away words in order to write them again, again and again until I will be satisfied. I do believe years since 2026 will be simply mine and a lot of great will come down from them - after all I'm *just* 26 years old guy from a place nobody have heard of before.
+
+P.S. Sorry, I don't mentioned you. I want you to *know* you had a fingerprint on me. I don't feel like I can do it yet. Would you be mad if I do?
