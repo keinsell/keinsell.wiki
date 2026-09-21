@@ -348,8 +348,6 @@ I've noticed I've a lot of femmine behavior when I spend time with myself (espec
 
 Moon Prism Power, Make-Up!
 
-WRITE AS IT WOULD BE A FICTION.
-
 ---
 
 I've skipped a page where I've had strong urge to accept myself by talking "me" out.
