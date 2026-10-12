@@ -1,0 +1,1 @@
+I’ve never wanted to be a knowledge to people and always hated when I have been treated like a knowledge, a mere repetition of what’s been observed and documented. I’ve always wanted to say what I’ve lived through and be proud of every moment which I happened to notice.
