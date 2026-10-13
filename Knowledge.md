@@ -1,0 +1,1 @@
+Knowledge or a wisdom have been already inside us the whole time, and I see it as something to which one awakens oneself rather than a something you gain from external world.
