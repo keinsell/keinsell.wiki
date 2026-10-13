@@ -1,4 +1,4 @@
-I've seen how life goes for a different groups of people, I'm no-one to judge you.
+**I've** seen how life been going out for a different groups of people, and if I could assure you I'm no-one to judge you.
 
 > "There's no drug in the world which could make a replacement for what love is."
 
@@ -11,6 +11,8 @@ I don't think stimulants are necessarily bad and I don't find them good either, 
 I do believe I could say some about other supplements which I happened to try through my life, there were some from which I have seen a potential for what I needed and others which were simply a misfit for me.
 
 I don't necessarily like [Merry Jane](https://en.wikipedia.org/wiki/Cannabis_(drug)) and honestly I don't *like* a drugs at all, more of a experiences which I happened to have on them and I see them as a filter which you can use yourself over a reality and perception. Nobody ever got hurt from a fresh perspective onto what one couldn't seen before. I wish one day I will be able to tell stories which I had. I've happened to have a necessary clue how to be in responsible touch with them and with same I had knowledge about them.
+
+Idk, I'm weird...
 
 I've had various wonderful trips (I don't like to calling them this way) on *very high* dosages of psychedelics ONLY WHEN I HAVE FALLEN IN LOVE without help of them, and love is a trip. When you merge consciousness or a soul with two entities then it's natural curiosity to find out what's inside of us and there been universe and then you fall in love within yourself as a newborn entity within a same life you have had (doubt-able) - it is sorta of afterlife. Honestly, I would never do such until I been tip pointed on it and I don't recommend.
 
