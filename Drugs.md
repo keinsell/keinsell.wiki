@@ -10,4 +10,4 @@ I don't think stimulants are necessarily bad and I don't find them good either, 
 
 I do believe I could say some about other supplements which I happened to try through my life, there were some from which I have seen a potential for what I needed and others which were simply a misfit for me.
 
-I don't necessarily like [Merry Jane](https://en.wikipedia.org/wiki/Cannabis_(drug)) and honestly I don't like a drugs at all, more of a experiences which I happened to have on them and I see them as a filter which you can use yourself over a reality and perception. Nobody ever got hurt from a fresh perspective onto what one couldn't seen before.
+I don't necessarily like [Merry Jane](https://en.wikipedia.org/wiki/Cannabis_(drug)) and honestly I don't *like* a drugs at all, more of a experiences which I happened to have on them and I see them as a filter which you can use yourself over a reality and perception. Nobody ever got hurt from a fresh perspective onto what one couldn't seen before. I wish one day I will be able to tell stories which I had.
