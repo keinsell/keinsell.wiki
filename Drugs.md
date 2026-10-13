@@ -8,4 +8,6 @@ Even through I've been obsessively living a caffeinated life, [I've decided to q
 
 I don't think stimulants are necessarily bad and I don't find them good either, whatever helps you and don't ruin you is fundamentally fine. I just want to add there's a "me" within which sometimes gets covered up with stimulants when you do them and you should remember that you are not yourself when you are on them. I've also noticed there's a difference how we "remember" facts depending on "how" we learned them, and therefore there's a difference in "sober" perceiving of "world" and "filtrated" one - latter makes you notice less.
 
-I do believe I could say some about other supplements which I happened to try through my life, there were some from which I have seen a potential for what I needed and others which were simply a misfit for me. 
+I do believe I could say some about other supplements which I happened to try through my life, there were some from which I have seen a potential for what I needed and others which were simply a misfit for me.
+
+I don't necessarily like [Merry Jane](https://en.wikipedia.org/wiki/Cannabis_(drug)) and honestly I don't like a drugs at all, more of a experiences which I happened to have on them and I see them as a filter which you can use yourself over a reality and perception. Nobody ever got hurt from a fresh perspective onto what one couldn't seen before.
