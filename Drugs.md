@@ -4,6 +4,8 @@
 
 Never been fan of Ethanol and sedatives which I've perceived as escape from life one have rather than taking up a fight with one's own problems, beliefs and others. There's never been anything wrong with feeling and maybe sometimes being overwhelmed by own feelings which have happened to me multiple times. I highly doubt this could ever help someone, but it's just mine word after all.
 
+I've never even once did Xanax in my life and it's something to be proud about.
+
 Even through I've been obsessively living a caffeinated life, [I've decided to quit](https://www.youtube.com/watch?v=Guk29oT7c5M&lc=Ugx57PBPAgX-GHlG72F4AaABAg) as with what I've been trying to get out of caffeine was never associated with mechanism of action coming out of caffeine and there's been plenty of other options which simply worked right. If I do it it's occasionally, my life is less stressful and much more pleasant.
 
 I don't think stimulants are necessarily bad and I don't find them good either, whatever helps you and don't ruin you is fundamentally fine. I just want to add there's a "me" within which sometimes gets covered up with stimulants when you do them and you should remember that you are not yourself when you are on them. I've also noticed there's a difference how we "remember" facts depending on "how" we learned them, and therefore there's a difference in "sober" perceiving of "world" and "filtrated" one - latter makes you notice less.
