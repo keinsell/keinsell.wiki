@@ -21,3 +21,5 @@ I've had various wonderful trips (I don't like to calling them this way) on *ver
 I've noticed if you are sensitive enough to your own feelings floating through a life, you can "find" a feeling in a place where you have been and it's usually what you seek? I don't know, life is weird.
 
 > I think it’s just going to get weirder and weirder and weirder, and finally it’s going to be so weird that people are going to have to talk about how weird it is… eventually people are going to say, ‘What the hell is going on?’ It’s just too nuts. It’s not enough to say it’s nuts; you have to explain why it’s so nuts.
+
+Maybe *deeper* was a better substitute for a word "weirder".
