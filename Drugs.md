@@ -6,4 +6,6 @@ Never been fan of Ethanol and sedatives which I've perceived as escape from life
 
 Even through I've been obsessively living a caffeinated life, [I've decided to quit](https://www.youtube.com/watch?v=Guk29oT7c5M&lc=Ugx57PBPAgX-GHlG72F4AaABAg) as with what I've been trying to get out of caffeine was never associated with mechanism of action coming out of caffeine and there's been plenty of other options which simply worked right. If I do it it's occasionally, my life is less stressful and much more pleasant.
 
+I don't think stimulants are necessarily bad and I don't find them good either, whatever helps you and don't ruin you is fundamentally fine. I just want to add there's a "me" within which sometimes gets covered up with stimulants when you do them and you should remember that you are not yourself when you are on them.
+
 I do believe I could say some about other supplements which I happened to try through my life, there were some from which I have seen a potential for what I needed and others which were simply a misfit for me. 
