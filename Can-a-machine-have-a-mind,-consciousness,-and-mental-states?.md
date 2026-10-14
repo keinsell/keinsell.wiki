@@ -1,0 +1,1 @@
+It's an interesting thought to philosophy about and I think there can be a "ghost"-like entity going through machine which might affect it's own behavior but this wouldn't necessarily mean machine can have a mind, rather is inside a mind. I'll talk about it other day.
