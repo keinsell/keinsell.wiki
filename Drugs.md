@@ -2,4 +2,6 @@
 
 > "There's no drug in the world which could make a replacement for what love is."
 
-Never been fan of Ethanol and sedatives which I've perceived as escape from life one have rather than taking up a fight with one's own problems, beliefs and others. There's never been anything wrong with feeling and maybe sometimes being overwhelmed by own feelings which have happened to me multiple times. I highly doubt this could ever help someone, but it's just mine word after all.
+I've never been a fan of [Ethanol](https://en.wikipedia.org/wiki/Ethanol) as a psychoactive substance and culture around it, through most of my life I've perceived it as a escape from life which been important to me and taking up a fight with one's won problems, believes and struggles. I don't say I've never happened to drink in social gatherings and others, I think it's just not worth it at all.
+
+My general advice is to don't do drugs, and if one is willing to do them, one should do it safely in a right company.
