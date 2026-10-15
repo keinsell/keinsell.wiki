@@ -7,3 +7,4 @@ I've never been a fan of [Ethanol](https://en.wikipedia.org/wiki/Ethanol) as a p
 I've seen [LSD-25]() might be beneficial in problem-solving and guiding oneself into solutions which wouldn't come out to a sober mind, and offering a fresh perspective on life. I've always liked [Mescaline]() and wanted to try out [Psilocybin](). I wished there will be day in which I could describe my experiences and lessons which I've internalized although ingredients which pushed me to them are least important.
 
 My general advice is to don't do drugs, and if one is willing to do them, one should do it safely in a right company.
+I can see myself saying which are useful where and being aware of potential side-effects, quite nothing more than this.
