@@ -6,4 +6,4 @@ I doubt I've ever wanted to be rich, it's more of a situation I always "wanted m
 
 I'm grateful for people who simply donated money to me for simply believing in me somewhere down on a road and wanted to see more of me, or maybe push me towards point I would feel obligated towards them to give more since they gave something for me, I mean... It is what it is.
 
-When I ever said I don't care about money, I always cared about your gesture and if ever I think it's been more important after all.
+When I ever said I don't care about money, I always cared about your gesture and if ever I think it's been more important after all. Most of the time I cannot even take it for what I did (and be it my curse...).
