@@ -1,0 +1,1 @@
+Logic isn't indicator of the only truth and logic cannot defend against itself.
