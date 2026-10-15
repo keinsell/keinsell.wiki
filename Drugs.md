@@ -6,4 +6,6 @@ I've never been a fan of [Ethanol](https://en.wikipedia.org/wiki/Ethanol) as a p
 
 I've seen [LSD-25]() might be beneficial in problem-solving and guiding oneself into solutions which wouldn't come out to a sober mind, and offering a fresh perspective on life.
 
+I've had [Mescaline]() experience in 2025 which made me philosophy about life quite a lot.
+
 My general advice is to don't do drugs, and if one is willing to do them, one should do it safely in a right company.
