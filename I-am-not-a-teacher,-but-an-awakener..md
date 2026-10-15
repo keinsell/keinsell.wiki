@@ -1,0 +1,1 @@
+Wisdom and knowledge cannot be “taught” or forced into someone’s mind from the outside, instead it’s possible for one to show pathways for other mind to draw out the knowledge and truth that already resides within the soul.
