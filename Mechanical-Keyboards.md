@@ -1,0 +1,1 @@
+I've had various models which I have liked and maybe there will be day when I will get myself a [Jolly Evolv](https://markerchun.com/jelly-evolv) or other position from ones which have caught my attention to replace my [IQUNIX ZONEX 75](https://iqunix.com/products/iqunix-super-zonex-75) which have it's own years.
