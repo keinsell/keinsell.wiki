@@ -1,1 +1,1 @@
-> Market always is driven by invisible hand, an hand which pushes price towards ground and lets go when price cannot sink any deeper and sits somewhat firmly, and helps price gain momentum when price was already grounded at some level.
+Market always is driven by invisible hand, an hand which pushes price towards ground and lets go when price cannot sink any deeper and sits somewhat firmly, and helps price gain momentum when price was already grounded at some level.
